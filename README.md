@@ -19,7 +19,7 @@
 
 ```json
 {
-  "name": "Usama Sarwar",
+  "name": "raviteja",
   "pronouns": "he/him",
   "role": "Full-Stack Flutter Developer",
   "location": "Pakistan 🇵🇰",
