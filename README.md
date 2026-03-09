@@ -12,7 +12,7 @@
 
 ---
 
-# Usama Sarwar
+# raviteja
 
 <div align="left">
 <!-- <img align="right" alt="Coding" width="350" src="images/coding.gif" style="border-radius: 15px; margin-left: 20px;"/> -->
